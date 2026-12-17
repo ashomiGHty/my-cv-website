@@ -5,7 +5,7 @@ p {color: rgb(27, 1, 10);font-family:Georgia, 'Times New Roman', serif;}
 a {font-family: Georgia, 'Times New Roman', serif;font-size: medium;font-weight: 200;}
 #main-title{font-size: xx-large;}
     h1,h2,h3 {font-family: Georgia, 'Times New Roman', serif;font-style: normal;}
-    nav a{color: rgb(8, 8, 88);text-decoration: none;
+    nav a{color: rgb(8, 8, 88);text-decoration: underline;
     font-weight: bold;margin-right: 10px;}
 button, input[type="submit"] { background: #007bff;
   color: white;border: none;border-radius: 20px;
