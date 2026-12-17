@@ -7,4 +7,6 @@ a {font-family: Georgia, 'Times New Roman', serif;font-size: medium;font-weight:
     h1,h2,h3 {font-family: Georgia, 'Times New Roman', serif;font-style: normal;}
     nav a{color: rgb(8, 8, 88);text-decoration: none;
     font-weight: bold;margin-right: 10px;}
-
+button, input[type="submit"] { background: #007bff;
+  color: white;border: none;border-radius: 20px;
+  padding: 8px 20px; font-weight: bold;}
