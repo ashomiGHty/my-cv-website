@@ -7,16 +7,17 @@ background-repeat: no-repeat;height: 400px;
 color: antiquewhite;text-align: center;padding-top: 100px;}
 .hero h1 {color: rgb(10, 65, 128);font-size:xx-large}
 p {color: rgb(27, 1, 10);font-family:
-'Franklin Gothic Medium', 'Arial Narrow',Arial, sans-serif;}
+'Franklin Gothic Medium', 'Arial Narrow',Arial, sans-serif;line-height: 1.6;}
 .card {background: #d8dce2;border:none;border-radius: 20px;
-box-shadow: #00050a;padding: 10px;}
+box-shadow:0 4px 6px #00050a;padding: 10px;}
 a {font-family:Georgia, 'Times New Roman', serif;;font-size: medium;font-weight: 200;}
 #main-title{font-size: xx-large;}
-    h1,h2,h3 {font-family: 'Franklin Gothic Medium', 
+    h1,h2,h3 {letter-spacing: 2px;
+text-transform: uppercase;font-family: 'Franklin Gothic Medium', 
     'Arial Narrow', Arial, sans-serif;font-style: normal;}
     nav a{color:white;text-decoration: none;
     font-weight: bold;margin-right: 10px;text-align: center;}
-    button,input [type="submit"] {background: #007bff;
+    button,input[type="submit"] {background: #007bff;
 color:white;border: none;border-radius: 20px; padding: 8px;
 font-weight: bold;}
 img {display: block;border-radius: 10px; margin: auto; 
