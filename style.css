@@ -33,4 +33,5 @@ img {display: block;border-radius: 10px; margin: auto;
 background: transparent;color:azure; border:1.5px solid rgb(22, 21, 21);
 padding:2px 20px}
 .top-btn{position:fixed;bottom:25px;right:25px;margin:2px;border-radius:15px;padding:10px
-         background-color:rgb(27,1,51)}
+       background-color:rgb(27,1,51)}
+a {color:white}
