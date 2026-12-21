@@ -15,7 +15,7 @@ a {font-family:Georgia, 'Times New Roman', serif;;font-size: medium;font-weight:
     h1,h2,h3 {letter-spacing: 2px;
 text-transform: uppercase;font-family: 'Franklin Gothic Medium', 
     'Arial Narrow', Arial, sans-serif;font-style: normal;}
-    nav a{color:white;text-decoration: none;
+    nav a{color:white;text-decoration: none;position:sticky;top:0
     font-weight: bold;margin-right: 10px;text-align: center;}
     button,input[type="submit"] {background: #007bff;
 color:white;border: none;border-radius: 20px; padding: 8px;
@@ -32,3 +32,5 @@ img {display: block;border-radius: 10px; margin: auto;
  button {margin: 5px; border-radius: 20px;
 background: transparent;color:azure; border:1.5px solid rgb(22, 21, 21);
 padding:2px 20px}
+.top-btn{position:fixed;bottom:25px;right:25px;margin:2px;border-radius:15px;padding:10px
+         background-color:rgb(27,1,51)}
