@@ -31,4 +31,4 @@ padding:2px 20px}
 .top-btn{position:fixed;bottom:25px;right:25px;margin:2px;border-radius:15px;
   padding:10px; text-decoration:none ;background-color:#0b2a6b;}
 a {color:white}
-nav .btn{position: sticky; top:0;background-color: white;}
+.nav btn{position: sticky; top:0;background-color: white;}
