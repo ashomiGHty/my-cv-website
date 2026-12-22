@@ -10,8 +10,7 @@ box-shadow:0 4px 6px #00050a;padding: 10px;}
 a {font-family:Georgia, 'Times New Roman', serif;;font-size: medium;font-weight: 200;}
 #main-title{font-size: xx-large;}
     h1,h2,h3 {letter-spacing: 2px;
-text-transform: uppercase;font-family: 'Franklin Gothic Medium', 
-    'Arial Narrow', Arial, sans-serif;font-style: normal;}
+text-transform: uppercase;font-family:'Trebuchet MS', Arial, sans-serif;font-style: normal;}
     nav a{color:#1f12b0;text-decoration: none;
     font-weight: bold;margin-right: 10px;text-align: center;}
     button,input[type="submit"] {background: #007bff;
