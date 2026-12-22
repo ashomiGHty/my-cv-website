@@ -1,4 +1,4 @@
-body{background-color: #bad3f7;margin: 0;}
+body{background-color: #0c0a29;margin: 0;}
 background-size: cover;background-position:center;
 background-repeat: no-repeat;height: 400px;
 color: antiquewhite;text-align: center;padding-top: 100px;}
@@ -31,5 +31,5 @@ padding:2px 20px}
 .top-btn{position:fixed;bottom:25px;right:25px;margin:2px;border-radius:15px;
   padding:10px; text-decoration:none ;background-color:#0b2a6b;}
 a {color:white}
-.btn{position: sticky; top:0;background-color: #bad3f7;color:#08120b;}
+.btn{position: sticky; top:0;background-color: #0c0a29;color:#08120b;}
  h1{font-size: 2rem;color:white; }
