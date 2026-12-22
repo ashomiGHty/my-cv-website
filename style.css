@@ -6,7 +6,7 @@ color: antiquewhite;text-align: center;padding-top: 100px;}
 p {color: #e0e8dc;font-family:
 'Franklin Gothic Medium', 'Arial Narrow',Arial, sans-serif;line-height: 1.6;}
 .card {background: #d8dce2;border:none;border-radius: 20px;
-box-shadow:0 4px 6px #00050a;padding: 10px;}
+box-shadow:0 4px 6px #00050a;padding: 10px; color:#0e1412; }
 a {font-family:Georgia, 'Times New Roman', serif;;font-size: medium;font-weight: 200;}
 #main-title{font-size: xx-large;}
     h1,h2,h3 {letter-spacing: 2px;
