@@ -17,7 +17,7 @@ text-transform: uppercase;font-family:'Trebuchet MS', Arial, sans-serif;font-sty
 color:white;border: none;border-radius: 20px; padding: 8px;
 font-weight: bold;}
 img {display: block;border-radius: 10px; margin: auto; 
-    width: 200px;height: 200px;align-content: center;}
+    width: 400px; height:400px;align-content: center;}
      figcaption {text-align: center;}
      input {border-radius: 10px;border: 2px solid gray;
     padding: 5px 5px 0;margin-bottom: 1px;}
