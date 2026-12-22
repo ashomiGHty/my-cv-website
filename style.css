@@ -2,8 +2,8 @@ body{background-color: #0c0a29;margin: 0;}
 background-size: cover;background-position:center;
 background-repeat: no-repeat;height: 400px;
 color: antiquewhite;text-align: center;padding-top: 100px;}
-.hero h1 {color: rgb(10, 65, 128);font-size:xx-large}
-p {color: rgb(27, 1, 10);font-family:
+.hero h1 {color:white;font-size:xx-large}
+p {color: #e0e8dc;font-family:
 'Franklin Gothic Medium', 'Arial Narrow',Arial, sans-serif;line-height: 1.6;}
 .card {background: #d8dce2;border:none;border-radius: 20px;
 box-shadow:0 4px 6px #00050a;padding: 10px;}
