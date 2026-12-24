@@ -10,24 +10,33 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
-    <nav class="btn" align="center">
-            <button><a href="pages/education.html">Education</a></button>
-            <button><a href="pages/contact.html">Contact</a></button>
-    </nav>
+    <nav class="navbar" align="center"> 
+        <button><a href="pages/education.html">Education</a></button>
+        <button><a href="pages/contact.html">Contact</a></button>
+        <button><a href="pages/gallery.html">Gallery</a></button>
+        </nav>
     <header class="hero">
-        <h1>Welcome to Asho Olorunfemi David CV website </h1>
-        <img src="images/profile.jpg" alt="asho olorunfemi david picture">
-    </header>
-    <main>
-        <p><b>My name is Asho Olorunfemi David,also known as ashomiGHty, a software developer from Lagos.</b></p>
+        <div class="card">
+            <a href="./images/profile.jpg" target="_blank">
+        <img src="./images/profile.jpg" alt="ashomiGHty picture"></a>
+        <h1 id="main-title">Asho Olorunfemi David</h1>
+        <p>My name is Asho Olorunfemi David,also known
+         as ashomiGHty, a software developer from 
+         Lagos.</p>
+        </div>
+        </header>
+        <main>
         <div>
+            <h1 align="center">Audio intro</h1>
         <audio controls src="media/intro.m4a"></audio>
         </div>
     <section class="card">
         <div>
+            <span class="badge">About</span>
             <h2>Education</h2>
             <ul>
                 <li>Hopewell nursery & primary school</li>
+                <li>El-shaddai model college</li>
                 <li>Omo-oye college</li>
                 <li>The polytechnic ibadan</li>
             </ul>
@@ -54,7 +63,7 @@
             <ul>
                 <li>A software developer<p>i'm a software 
                     developer who started my journey from 
-                    html to javascript with everyday day 
+                    html to javascript with everyday 
                     practice.</p></li>
                 <li>A mobile phone engineer<p>I'm also a 
                     mobile phone engineer with over 4 years
@@ -83,10 +92,10 @@
                     </ol>
         </article>
     </section>
-        <a href="#" class="top-btn">Back to top</a>
     </main>
     <footer>
         <P>&copy;2026 ashomiGHty</P>
+        <p id="back-to-top"><a href="#top">Back to top↑</a></p>
     </footer>
 </body>
 </html>
