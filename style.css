@@ -43,6 +43,9 @@ border:1.5px solid rgb(14, 13, 13);padding:2px 20px}
 .navbar button {margin: 5px; border-radius: 20px;
 background: transparent;color:azure; 
 border:1.5px solid rgb(247, 241, 241);padding:2px 20px}
+:root{--primary:#1758b7;--accent:#ffd52e;--text:#1a1a1a;}
+button:hover{background-color: #0b2a6b;
+     transform:translateY(-2px) ;}
 /*css-gallery*/
 .gallery{display: grid;grid-template-columns:repeat(auto-fit,
     minmax(220px,1fr));gap: 16px;}
